@@ -37,7 +37,7 @@ type Worker struct {
 // succeed, unlike transient errors (network failures, rate limiting, 5xx-equivalents).
 var ErrInvalidCredentials = errors.New("porkbun: invalid API key/secret")
 
-// ErrNotSaved is that Porkbun accepted an update of a record and, asked for the record afterwards, still has the old value.
+// ErrNotSaved is that Porkbun accepted an update of a record and, asked for the record afterward, still has the old value.
 var ErrNotSaved = errors.New("porkbun: the update was not saved")
 
 // isInvalidCredentialsMessage checks a Porkbun error message for the known text it returns
