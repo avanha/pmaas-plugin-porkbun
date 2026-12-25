@@ -113,7 +113,7 @@ func (w *Worker) Err() error {
 func (w *Worker) cancelRequest(request *common.Request) {
 	if request.ResultCh != nil {
 		request.ResultCh <- common.DnsRecordResult{
-			Error: errors.New("request cancelled"),
+			Error: errors.New("request canceled"),
 		}
 	}
 }

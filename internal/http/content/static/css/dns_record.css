@@ -39,7 +39,7 @@
 }
 
 .entity-dns-record .record-value.unknown {
-    color: grey;
+    color: gray;
 }
 .entity-dns-record > * .label {
     white-space: nowrap;
